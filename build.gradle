@@ -1,0 +1,10 @@
+plugins { id 'dev.architectury.loom' version '1.7-SNAPSHOT' }
+version = '0.2.0'
+group = 'com.minephone'
+repositories { maven { url = 'https://maven.minecraftforge.net/' } }
+dependencies {
+    minecraft 'com.mojang:minecraft:1.21.1'
+    mappings 'net.fabricmc:yarn:1.21.1+build.3:v2'
+    forge 'net.minecraftforge:forge:1.21.1-52.0.40'
+}
+tasks.withType(JavaCompile).configureEach { options.release = 21; options.encoding = 'UTF-8' }
